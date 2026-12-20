@@ -1,0 +1,18 @@
+{
+  "name": "走A的炮车｜国企 IT 项目经理",
+  "short_name": "走A的炮车",
+  "description": "7 年国企 IT 项目经理，分享国企职业选择、项目实践与个人成长。",
+  "lang": "zh-CN",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F0E6",
+  "theme_color": "#F5F0E6",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 购买域名并完成 DNS 解析后，将下面替换为真实域名。
+# Sitemap: https://your-domain.com/sitemap.xml
